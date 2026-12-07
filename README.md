@@ -40,5 +40,3 @@ Upon completion of this lab, you will be able to:
 ### Solution
 
 **Interactive dashboard**: [View on Tableau Public](https://public.tableau.com/app/profile/catarina.braga.macedo/viz/SolutionTableauLab/Dashboard)
-
-Workbook: [tableau-lab.twbx](tableau-lab.twbx)
