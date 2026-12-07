@@ -16,7 +16,7 @@ Upon completion of this lab, you will be able to:
 
 ### Instructions
 
-1. **Data Import**: Begin by loading the dataset `we_fn_use_c_marketing_customer_value_analysis.csv` available [here](https://raw.githubusercontent.com/data-bootcamp-v4/data/main/we_fn_use_c_marketing_customer_value_analysis.csv) into Tableau.
+1. **Data Import**: Begin by loading the dataset `we_fn_use_c_marketing_customer_value_analysis.csv` available [here](tr) into Tableau.
 
 2. **Gender Barplot**: Create a barplot to visualize the distribution of customers by **Gender**.
 
@@ -36,3 +36,9 @@ Upon completion of this lab, you will be able to:
 
 10. **Save Your Work**: Preserve your Tableau workbook by saving it as `tableau-lab.tbwx`.
 
+
+### Solution
+
+**Interactive dashboard**: [View on Tableau Public](https://public.tableau.com/app/profile/catarina.braga.macedo/viz/SolutionTableauLab/Dashboard)
+
+Workbook: [tableau-lab.twbx](tableau-lab.twbx)
